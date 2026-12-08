@@ -1,30 +1,39 @@
-# Dokumentasi API & Testing Postman (JWT Auth & Komik CRUD)
+# 231_API_Deployment
 
-Berikut adalah hasil pengujian endpoint menggunakan Postman:
+Praktikum 10 - Deployment REST API Express.js & Sequelize ke **Vercel** menggunakan database **PostgreSQL (Supabase)**.
 
-## 1. Authentication (User)
-
-### Register (`POST /api/register`)
-![POST Register](POST_REGIS.png)
-
-### Login (`POST /api/login`)
-![POST Login](POST_LOGIN.png)
+## Informasi Mahasiswa
+- **Nama:** Rayvanza Davida Ramadhan
+- **NIM:** 20240140231
+- **Kelas:** Teknologi Informasi - E
+- **Link Deployment Vercel:** https://231-api-deployment.vercel.app/
 
 ---
 
-## 2. Komik CRUD
+## Screenshot Dashboard Vercel
+![Dashboard Vercel](screenshot_13/Screenshot%20(856).png)
 
-### Create Komik (`POST /api/komik`)
-![POST Komik](POST.png)
+---
 
-### Get All Komik (`GET /api/komik`)
-![GET All Komik](GET.png)
+## Screenshot Pengujian API di Postman (Endpoint Vercel)
 
-### Get Komik By ID (`GET /api/komik/:id`)
-![GET Komik By ID](GETbyID.png)
+### 1. Register (`POST /api/register`)
+![Register](screenshot_13/Screenshot%20(847).png)
 
-### Update Komik (`PUT /api/komik/:id`)
-![PUT Komik](PUT.png)
+### 2. Login (`POST /api/login`)
+![Login](screenshot_13/Screenshot%20(848).png)
 
-### Delete Komik (`DELETE /api/komik/:id`)
-![DELETE Komik](DELETE.png)
+### 3. Tambah Komik (`POST /api/komik`)
+![Create Komik](screenshot_13/Screenshot%20(851).png)
+
+### 4. Tampilkan Semua Komik (`GET /api/komik`)
+![Get All Komik](screenshot_13/Screenshot%20(852).png)
+
+### 5. Tampilkan Komik berdasarkan ID (`GET /api/komik/1`)
+![Get Komik By ID](screenshot_13/Screenshot%20(853).png)
+
+### 6. Update Komik (`PUT /api/komik/1`)
+![Update Komik](screenshot_13/Screenshot%20(854).png)
+
+### 7. Hapus Komik (`DELETE /api/komik/1`)
+![Delete Komik](screenshot_13/Screenshot%20(855).png)
